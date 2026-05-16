@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrity Quest — เข้าสู่ระบบ</title>
+  <meta name="description" content="แพลตฟอร์มเกมการเรียนรู้คุณธรรมและความซื่อสัตย์สำหรับนักเรียน" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+<body>
+<div class="login-page">
+
+  <!-- Background -->
+  <div class="login-bg"></div>
+  <div class="cloud cloud-1"></div>
+  <div class="cloud cloud-2"></div>
+  <div class="cloud cloud-3"></div>
+
+  <!-- Twinkling Stars -->
+  <span class="star-particle" style="top:12%;left:15%;animation-delay:0s">⭐</span>
+  <span class="star-particle" style="top:20%;right:20%;animation-delay:.7s">✨</span>
+  <span class="star-particle" style="top:8%;right:35%;animation-delay:1.4s">⭐</span>
+  <span class="star-particle" style="top:35%;left:8%;animation-delay:.3s">✨</span>
+
+  <!-- Ground -->
+  <div class="login-ground"></div>
+
+  <!-- Floating Islands -->
+  <div class="island island-left">
+    <svg width="140" height="80" viewBox="0 0 140 80">
+      <ellipse cx="70" cy="65" rx="65" ry="18" fill="#5D8A3C"/>
+      <ellipse cx="70" cy="58" rx="55" ry="14" fill="#6AB04C"/>
+      <rect x="55" y="20" width="12" height="40" fill="#8B6914" rx="3"/>
+      <polygon points="35,20 61,20 48,0" fill="#2E7D32"/>
+      <polygon points="42,28 65,28 53,10" fill="#388E3C"/>
+      <rect x="78" y="32" width="10" height="28" fill="#7B5200" rx="2"/>
+      <polygon points="62,32 88,32 75,16" fill="#43A047"/>
+    </svg>
+  </div>
+  <div class="island island-right">
+    <svg width="120" height="70" viewBox="0 0 120 70">
+      <ellipse cx="60" cy="58" rx="55" ry="15" fill="#5D8A3C"/>
+      <ellipse cx="60" cy="50" rx="45" ry="12" fill="#6AB04C"/>
+      <rect x="48" y="18" width="10" height="34" fill="#8B6914" rx="2"/>
+      <polygon points="30,18 58,18 44,2" fill="#2E7D32"/>
+      <polygon points="36,26 60,26 48,12" fill="#388E3C"/>
+    </svg>
+  </div>
+
+  <!-- Main Content -->
+  <div class="login-content">
+
+    <!-- Hero Mascot -->
+    <div class="hero-mascot">
+      <svg width="260" height="300" viewBox="0 0 260 300">
+        <!-- Body -->
+        <ellipse cx="130" cy="200" rx="60" ry="70" fill="#4A90D9"/>
+        <!-- Cape -->
+        <path d="M75,175 Q50,230 70,280 Q100,260 130,270 Q160,260 190,280 Q210,230 185,175 Q160,185 130,190 Q100,185 75,175Z" fill="#1A4F8A"/>
+        <!-- Head -->
+        <circle cx="130" cy="120" r="55" fill="#FFD700"/>
+        <!-- Eyes -->
+        <circle cx="112" cy="112" r="10" fill="white"/>
+        <circle cx="148" cy="112" r="10" fill="white"/>
+        <circle cx="115" cy="114" r="6" fill="#1A4F8A"/>
+        <circle cx="151" cy="114" r="6" fill="#1A4F8A"/>
+        <circle cx="117" cy="112" r="2" fill="white"/>
+        <circle cx="153" cy="112" r="2" fill="white"/>
+        <!-- Smile -->
+        <path d="M112,135 Q130,150 148,135" stroke="#1A4F8A" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <!-- Cheeks -->
+        <circle cx="100" cy="130" r="8" fill="#FF8C69" opacity="0.6"/>
+        <circle cx="160" cy="130" r="8" fill="#FF8C69" opacity="0.6"/>
+        <!-- Hat -->
+        <rect x="90" y="68" width="80" height="14" rx="7" fill="#1A4F8A"/>
+        <rect x="100" y="30" width="60" height="44" rx="10" fill="#1A4F8A"/>
+        <text x="130" y="60" text-anchor="middle" font-size="20" fill="#F6D860">⚖</text>
+        <!-- Arms -->
+        <ellipse cx="72" cy="185" rx="16" ry="30" fill="#4A90D9" transform="rotate(-20,72,185)"/>
+        <ellipse cx="188" cy="185" rx="16" ry="30" fill="#4A90D9" transform="rotate(20,188,185)"/>
+        <!-- Shield -->
+        <path d="M55,170 Q40,185 55,205 Q60,215 72,210 Q84,215 89,205 Q104,185 89,170 Z" fill="#F6D860" stroke="#E07320" stroke-width="2"/>
+        <text x="72" y="195" text-anchor="middle" font-size="16" fill="#1A4F8A">🛡</text>
+        <!-- Star wand -->
+        <line x1="190" y1="165" x2="215" y2="140" stroke="#F6D860" stroke-width="4"/>
+        <text x="215" y="140" font-size="20" text-anchor="middle" fill="#F6D860">⭐</text>
+        <!-- Legs -->
+        <ellipse cx="112" cy="272" rx="14" ry="22" fill="#2B6CB0"/>
+        <ellipse cx="148" cy="272" rx="14" ry="22" fill="#2B6CB0"/>
+        <ellipse cx="112" cy="292" rx="18" ry="9" fill="#1A3A5C"/>
+        <ellipse cx="148" cy="292" rx="18" ry="9" fill="#1A3A5C"/>
+      </svg>
+    </div>
+
+    <!-- Login Box -->
+    <div class="login-box animate-fadeInScale">
+      <div class="login-title">
+        <div class="logo-wrap">
+          <div class="logo-icon">⚖️</div>
+          <span class="logo-text">Integrity<span>Quest</span></span>
+        </div>
+        <p class="subtitle">แพลตฟอร์มเรียนรู้คุณธรรมความซื่อสัตย์</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="auth-tabs">
+        <div class="auth-tab active" id="tab-login" onclick="switchTab('login')">เข้าสู่ระบบ</div>
+        <div class="auth-tab" id="tab-register" onclick="switchTab('register')">สมัครสมาชิก</div>
+      </div>
+
+      <!-- Error Message -->
+      <div class="error-msg" id="error-msg"></div>
+
+      <!-- Demo Accounts -->
+      <div class="demo-accounts" id="demo-hint">
+        <strong>บัญชีทดสอบ:</strong> student1 / demo123 &nbsp;|&nbsp; admin / admin123
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label class="form-label">ชื่อผู้ใช้</label>
+          <div class="form-input-wrap">
+            <span class="form-input-icon">👤</span>
+            <input class="form-input" id="login-username" type="text" placeholder="กรอกชื่อผู้ใช้" autocomplete="username" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">รหัสผ่าน</label>
+          <div class="form-input-wrap">
+            <span class="form-input-icon">🔒</span>
+            <input class="form-input" id="login-password" type="password" placeholder="กรอกรหัสผ่าน" autocomplete="current-password" required />
+            <button type="button" class="form-input-toggle" id="toggle-pw" onclick="togglePw()">👁️</button>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg login-btn" id="login-btn">
+          <span class="btn-loader"></span>
+          <span class="btn-text">🚀 เข้าสู่ระบบ</span>
+        </button>
+        <a class="forgot-link" onclick="showForgot()">ลืมรหัสผ่าน?</a>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" style="display:none" onsubmit="handleRegister(event)">
+        <div class="form-group">
+          <label class="form-label">ชื่อแสดง</label>
+          <div class="form-input-wrap">
+            <span class="form-input-icon">😊</span>
+            <input class="form-input" id="reg-name" type="text" placeholder="ชื่อที่จะแสดงในเกม" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">ชื่อผู้ใช้</label>
+          <div class="form-input-wrap">
+            <span class="form-input-icon">👤</span>
+            <input class="form-input" id="reg-username" type="text" placeholder="อย่างน้อย 3 ตัวอักษร" autocomplete="username" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">รหัสผ่าน</label>
+          <div class="form-input-wrap">
+            <span class="form-input-icon">🔒</span>
+            <input class="form-input" id="reg-password" type="password" placeholder="อย่างน้อย 6 ตัวอักษร" autocomplete="new-password" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-green btn-lg login-btn" id="reg-btn">
+          <span class="btn-loader"></span>
+          <span class="btn-text">✨ สมัครสมาชิก</span>
+        </button>
+      </form>
+
+      <div class="admin-link">
+        <a href="admin.html">เข้าสู่ระบบในฐานะผู้ดูแล →</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="js/auth.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Integrity Quest — Admin Dashboard</title>
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/admin.css"/>
+</head>
+<body>
+<div class="admin-page">
+
+  <!-- Admin Nav -->
+  <nav class="admin-nav">
+    <div class="admin-nav-brand">
+      <span>⚖️</span>
+      <span>Integrity<span style="color:var(--orange)">Quest</span></span>
+      <div class="admin-nav-divider"></div>
+      <span class="admin-nav-section">แผงควบคุมผู้ดูแล</span>
+    </div>
+    <div class="admin-nav-right">
+      <div class="admin-user">
+        <div class="admin-avatar" id="admin-avatar">A</div>
+        <span id="admin-name">ผู้ดูแล</span>
+      </div>
+      <button class="admin-settings-btn" onclick="Auth.logout()" title="ออกจากระบบ">🚪</button>
+      <a href="map.html" class="admin-settings-btn" style="display:flex;align-items:center" title="ไปหน้าเกม">🗺️</a>
+    </div>
+  </nav>
+
+  <div class="admin-layout">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <div class="sidebar-section-label">เมนูหลัก</div>
+      <button class="sidebar-nav-item active" id="nav-overview" onclick="showSection('overview')">
+        <span class="nav-icon">📊</span> ภาพรวม
+      </button>
+      <button class="sidebar-nav-item" id="nav-users" onclick="showSection('users')">
+        <span class="nav-icon">👥</span> จัดการผู้ใช้
+      </button>
+      <button class="sidebar-nav-item" id="nav-progress" onclick="showSection('progress')">
+        <span class="nav-icon">📈</span> ความคืบหน้า
+      </button>
+      <button class="sidebar-nav-item" id="nav-leaderboard" onclick="showSection('leaderboard')">
+        <span class="nav-icon">🏆</span> อันดับผู้เล่น
+      </button>
+      <div class="sidebar-section-label">ระบบ</div>
+      <button class="sidebar-nav-item" onclick="resetAllData()">
+        <span class="nav-icon">🔄</span> รีเซ็ตข้อมูล
+      </button>
+      <button class="sidebar-nav-item" onclick="Auth.logout()">
+        <span class="nav-icon">🚪</span> ออกจากระบบ
+      </button>
+    </aside>
+
+    <!-- Main -->
+    <main class="admin-main" id="admin-main"></main>
+  </div>
+</div>
+
+<div class="toast-container" id="toast-container"></div>
+<script src="js/auth.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

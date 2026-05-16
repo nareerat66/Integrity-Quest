@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrity Quest — บทเรียน</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/map.css" />
+  <link rel="stylesheet" href="css/unit.css" />
+</head>
+<body>
+<div class="app-shell">
+
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-logo" onclick="location.href='map.html'">
+      <div class="nav-logo-icon">⚖️</div>
+      <div>
+        <div class="nav-logo-text">Integrity<span>Quest</span></div>
+        <div class="nav-logo-sub">แพลตฟอร์มคุณธรรมความซื่อสัตย์</div>
+      </div>
+    </div>
+    <div class="nav-center hide-mobile">
+      <div class="streak-badge">🔥 <span id="nav-streak">0</span> วัน</div>
+      <div class="coin-badge">🪙 <span id="nav-coins">0</span></div>
+    </div>
+    <div class="nav-right">
+      <div class="nav-xp hide-mobile">
+        <span class="nav-xp-label">XP</span>
+        <span class="nav-xp-val" id="nav-xp">0</span>
+      </div>
+      <button class="user-avatar-btn" onclick="Auth.logout()">
+        <div class="user-avatar-img" id="user-initial">?</div>
+        <span class="user-avatar-name hide-mobile" id="user-name">...</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Unit Content -->
+  <div style="flex:1;padding:1.5rem;max-width:900px;margin:0 auto;width:100%">
+
+    <!-- Unit Header -->
+    <div class="unit-header">
+      <button class="back-btn" onclick="location.href='map.html'">← กลับแผนที่</button>
+      <div class="unit-hero">
+        <div class="unit-hero-title" id="unit-title">กำลังโหลด...</div>
+        <div class="unit-hero-sub" id="unit-desc"></div>
+        <div class="unit-concept-badge" id="unit-badge">📖 บทเรียน</div>
+      </div>
+    </div>
+
+    <!-- Unit Progress -->
+    <div class="unit-progress-bar-wrap">
+      <div class="unit-progress-label">
+        <span>ความคืบหน้า</span>
+        <span class="unit-progress-pct" id="unit-pct">0%</span>
+      </div>
+      <div class="xp-bar-wrap"><div class="xp-bar-fill" id="unit-prog-bar" style="width:0%"></div></div>
+    </div>
+
+    <!-- Flip Cards Section -->
+    <div class="info-cards-section">
+      <div class="info-cards-label">📚 ความรู้สำคัญ — แตะการ์ดเพื่อเรียนรู้</div>
+      <div class="info-cards-row" id="flip-cards"></div>
+    </div>
+
+    <!-- Levels Section -->
+    <div class="levels-section">
+      <div class="levels-label">🎮 ด่านกิจกรรม</div>
+      <div class="levels-list" id="levels-list"></div>
+    </div>
+
+  </div>
+
+  <footer class="app-footer">
+    <span style="color:var(--text-light);font-size:.8rem">Integrity Quest © 2026</span>
+  </footer>
+</div>
+
+<!-- Toast -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="js/auth.js"></script>
+<script src="js/unit.js"></script>
+</body>
+</html>

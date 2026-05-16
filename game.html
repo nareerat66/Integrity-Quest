@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Integrity Quest — เกม</title>
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/map.css"/>
+  <link rel="stylesheet" href="css/games.css"/>
+</head>
+<body>
+<div class="app-shell">
+  <nav class="top-nav">
+    <div class="nav-logo" onclick="confirmExit()">
+      <div class="nav-logo-icon">⚖️</div>
+      <div>
+        <div class="nav-logo-text">Integrity<span>Quest</span></div>
+        <div class="nav-logo-sub" id="game-nav-sub">กำลังโหลด...</div>
+      </div>
+    </div>
+    <div class="nav-center hide-mobile">
+      <div class="streak-badge">🔥 <span id="nav-streak">0</span></div>
+      <div class="coin-badge">🪙 <span id="nav-coins">0</span></div>
+    </div>
+    <div class="nav-right">
+      <div class="nav-xp hide-mobile">
+        <span class="nav-xp-label">XP</span>
+        <span class="nav-xp-val" id="nav-xp">0</span>
+      </div>
+      <button class="btn btn-ghost btn-sm" onclick="confirmExit()" style="color:white;border-color:rgba(255,255,255,0.4)">✕ ออก</button>
+    </div>
+  </nav>
+
+  <!-- Game Container -->
+  <div id="game-container" style="flex:1;overflow-y:auto"></div>
+</div>
+
+<!-- Toast -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="js/auth.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>
